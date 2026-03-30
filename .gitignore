@@ -1,0 +1,24 @@
+# Private company registry — contains internal IDs
+skills/paperclip-ops/references/companies.md
+
+# Node modules
+node_modules/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings — contains session-specific paths and IDs
+.claude/settings.local.json
+
+# Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp/output files
+/tmp/
+*.tmp
+*.log
+QA_REPORT.md
